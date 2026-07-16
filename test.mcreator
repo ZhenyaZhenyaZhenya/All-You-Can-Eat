@@ -1,0 +1,174 @@
+{
+  "mod_elements": [
+    {
+      "name": "PixieDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pixie_dust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/models/item/pixie_dust.json",
+          "src/main/resources/assets/test/items/pixie_dust.json",
+          "src/main/java/net/mcreator/test/item/PixieDustItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PixieEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pixie_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/test/procedures/PixieEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AllayWingsItem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "allay_wings_item",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/models/item/allay_wings_item.json",
+          "src/main/resources/assets/test/items/allay_wings_item.json",
+          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java"
+        ]
+      }
+    },
+    {
+      "name": "AllayWings",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "allay_wings",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_table/entities/allay.json"
+        ]
+      }
+    },
+    {
+      "name": "MortrarAndPestleItem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mortrar_and_pestle_item",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json",
+          "src/main/resources/assets/test/models/item/mortrar_and_pestle_item.json",
+          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MortarAndPestleRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mortar_and_pestle_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/advancement/recipes/mortar_and_pestle_recipe.json",
+          "src/main/resources/data/test/recipe/mortar_and_pestle_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:meat": [
+      "~CUSTOM:AllayWingsItem"
+    ],
+    "ITEMS:minecraft:blocksformortar": [
+      "Blocks.STONE#1",
+      "Blocks.STONE#5",
+      "Blocks.STONE#3"
+    ],
+    "ITEMS:minecraft:food": [
+      "Items.APPLE",
+      "Items.GOLDEN_APPLE#0",
+      "Items.GOLDEN_APPLE#1",
+      "Items.CARROT",
+      "Items.POTATO",
+      "Items.BAKED_POTATO",
+      "Items.POISONOUS_POTATO",
+      "Items.GOLDEN_CARROT",
+      "Items.BREAD",
+      "Items.MELON",
+      "Items.SWEET_BERRIES",
+      "Items.GLOW_BERRIES",
+      "Items.FISH#0",
+      "Items.FISH#1",
+      "Items.FISH#2",
+      "Items.FISH#3",
+      "Items.COOKED_FISH#0",
+      "Items.COOKED_FISH#1",
+      "Items.PORKCHOP",
+      "Items.COOKED_PORKCHOP",
+      "Items.BEEF",
+      "Items.COOKED_BEEF",
+      "Items.CHICKEN",
+      "Items.COOKED_CHICKEN",
+      "Items.RABBIT",
+      "Items.COOKED_RABBIT",
+      "Items.MUTTON",
+      "Items.COOKED_MUTTON",
+      "Items.ROTTEN_FLESH",
+      "Items.CHORUS_FRUIT",
+      "Items.BEETROOT",
+      "Items.SPIDER_EYE",
+      "CUSTOM:PixieDust",
+      "CUSTOM:AllayWingsItem"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.test.pixie_dust": "Pixie Dust",
+      "item.test.allay_wings_item": "Allay Wings Item",
+      "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/test/init/TestModItems.java",
+      "src/main/java/net/mcreator/test/init/TestModTabs.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/test/TestMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "test",
+    "modName": "test",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "modElementsPackage": "net.mcreator.test"
+  },
+  "mcreatorVersion": 202600114619
+}
