@@ -1,8 +1,22 @@
 package net.mcreator.test.recipe.brewing;
 
+import net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent;
+import net.neoforged.neoforge.common.brewing.IBrewingRecipe;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+
+import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.alchemy.Potions;
+import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Item;
+import net.minecraft.core.component.DataComponents;
+
+import net.mcreator.test.init.TestModItems;
+
 @EventBusSubscriber
 public class FrogPotionBrewingRecipe implements IBrewingRecipe {
-
 	@SubscribeEvent
 	public static void init(RegisterBrewingRecipesEvent event) {
 		event.getBuilder().addRecipe(new FrogPotionBrewingRecipe());
@@ -26,5 +40,4 @@ public class FrogPotionBrewingRecipe implements IBrewingRecipe {
 		}
 		return ItemStack.EMPTY;
 	}
-
 }

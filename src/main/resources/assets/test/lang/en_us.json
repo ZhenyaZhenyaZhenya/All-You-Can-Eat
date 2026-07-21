@@ -1,5 +1,9 @@
 {
   "item.test.pixie_dust": "Pixie Dust",
   "item.test.allay_wings_item": "Allay Wings Item",
-  "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+  "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
+  "advancements.you_monster.descr": "Grind up allay wings using a mortar and pestle.",
+  "advancements.you_monster.title": "You monster...",
+  "item.test.cooked_frog_legs": "Cooked Frog Legs",
+  "item.test.frog_legs": "Raw Frog Legs"
 }

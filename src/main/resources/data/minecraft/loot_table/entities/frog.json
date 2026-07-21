@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "test:deleted_mod_element",
+          "name": "test:frog_legs",
           "weight": 1,
           "functions": [
             {

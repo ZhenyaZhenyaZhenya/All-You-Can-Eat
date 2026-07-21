@@ -3,7 +3,7 @@
   "category": "food",
   "experience": 0.5,
   "cookingtime": 600,
-  "ingredient": "test:deleted_mod_element",
+  "ingredient": "test:frog_legs",
   "result": {
     "id": "test:cooked_frog_legs"
   }

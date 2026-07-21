@@ -9,8 +9,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/test/models/item/pixie_dust.json",
-          "src/main/resources/assets/test/items/pixie_dust.json",
-          "src/main/java/net/mcreator/test/item/PixieDustItem.java"
+          "src/main/java/net/mcreator/test/item/PixieDustItem.java",
+          "src/main/resources/assets/test/items/pixie_dust.json"
         ]
       }
     },
@@ -40,9 +40,9 @@
       "registry_name": "allay_wings_item",
       "metadata": {
         "files": [
-          "src/main/resources/assets/test/models/item/allay_wings_item.json",
+          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java",
           "src/main/resources/assets/test/items/allay_wings_item.json",
-          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java"
+          "src/main/resources/assets/test/models/item/allay_wings_item.json"
         ]
       }
     },
@@ -66,9 +66,9 @@
       "registry_name": "mortrar_and_pestle_item",
       "metadata": {
         "files": [
-          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json",
           "src/main/resources/assets/test/models/item/mortrar_and_pestle_item.json",
-          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java"
+          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java",
+          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json"
         ]
       }
     },
@@ -80,8 +80,8 @@
       "registry_name": "mortar_and_pestle_recipe",
       "metadata": {
         "files": [
-          "src/main/resources/data/test/advancement/recipes/mortar_and_pestle_recipe.json",
-          "src/main/resources/data/test/recipe/mortar_and_pestle_recipe.json"
+          "src/main/resources/data/test/recipe/mortar_and_pestle_recipe.json",
+          "src/main/resources/data/test/advancement/recipes/mortar_and_pestle_recipe.json"
         ]
       }
     },
@@ -278,16 +278,34 @@
     "en_us": {
       "item.test.pixie_dust": "Pixie Dust",
       "item.test.allay_wings_item": "Allay Wings Item",
-      "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+      "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
+      "advancements.you_monster.descr": "Grind up allay wings using a mortar and pestle.",
+      "advancements.you_monster.title": "You monster...",
+      "item.test.cooked_frog_legs": "Cooked Frog Legs",
+      "item.test.frog_legs": "Raw Frog Legs"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/test/init/TestModItems.java",
-      "src/main/java/net/mcreator/test/init/TestModTabs.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/test/init/TestModRenderStateModifiers.java",
+      "src/main/java/net/mcreator/test/TestModPlayerAnimationAPI.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/mcreator/test/network/PlayPlayerAnimationMessage.java",
+      "src/main/java/net/mcreator/test/mixin/CameraAccessor.java",
+      "src/main/java/net/mcreator/test/mixin/EntityRenderDispatcherMixin.java",
+      "src/main/java/net/mcreator/test/mixin/EntityRendererMixin.java",
+      "src/main/resources/test.mixins.json",
+      "src/main/java/net/mcreator/test/mixin/PlayerAnimationRendererMixin.java",
+      "src/main/java/net/mcreator/test/mixin/LivingEntityRendererMixin.java",
+      "src/main/java/net/mcreator/test/TestMod.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/test/TestMod.java"
+      "src/main/java/net/mcreator/test/mixin/LevelRendererMixin.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/test/mixin/PlayerAnimationMixin.java",
+      "src/main/java/net/mcreator/test/init/TestModTabs.java",
+      "src/main/java/net/mcreator/test/mixin/ItemInHandLayerMixin.java",
+      "src/main/java/net/mcreator/test/mixin/ItemInHandRendererMixin.java"
     ]
   },
   "foldersRoot": {
