@@ -23,6 +23,8 @@ public class TestModTabs {
 		if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
 			tabData.accept(TestModItems.PIXIE_DUST.get());
 			tabData.accept(TestModItems.ALLAY_WINGS_ITEM.get());
+			tabData.accept(TestModItems.COOKED_FROG_LEGS.get());
+			tabData.accept(TestModItems.FROG_LEGS.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(TestModItems.MORTRAR_AND_PESTLE_ITEM.get());
 		}

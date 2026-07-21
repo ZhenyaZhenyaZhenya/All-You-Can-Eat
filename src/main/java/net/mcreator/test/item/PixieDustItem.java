@@ -16,11 +16,6 @@ public class PixieDustItem extends Item {
 	}
 
 	@Override
-	public boolean isFoil(ItemStack itemstack) {
-		return true;
-	}
-
-	@Override
 	public ItemStack finishUsingItem(ItemStack itemstack, Level world, LivingEntity entity) {
 		ItemStack retval = super.finishUsingItem(itemstack, world, entity);
 		PixieEffectProcedure.execute(entity);

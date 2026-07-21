@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "experience": 0.5,
+  "cookingtime": 100,
+  "ingredient": "test:frog_legs",
+  "result": {
+    "id": "test:cooked_frog_legs"
+  }
+}

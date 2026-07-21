@@ -9,8 +9,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/test/models/item/pixie_dust.json",
-          "src/main/java/net/mcreator/test/item/PixieDustItem.java",
-          "src/main/resources/assets/test/items/pixie_dust.json"
+          "src/main/resources/assets/test/items/pixie_dust.json",
+          "src/main/java/net/mcreator/test/item/PixieDustItem.java"
         ]
       }
     },
@@ -40,9 +40,9 @@
       "registry_name": "allay_wings_item",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java",
+          "src/main/resources/assets/test/models/item/allay_wings_item.json",
           "src/main/resources/assets/test/items/allay_wings_item.json",
-          "src/main/resources/assets/test/models/item/allay_wings_item.json"
+          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java"
         ]
       }
     },
@@ -66,9 +66,9 @@
       "registry_name": "mortrar_and_pestle_item",
       "metadata": {
         "files": [
+          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json",
           "src/main/resources/assets/test/models/item/mortrar_and_pestle_item.json",
-          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java",
-          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json"
+          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java"
         ]
       }
     },
@@ -130,12 +130,105 @@
           "src/main/java/net/mcreator/test/procedures/MortarGrindProcedure.java"
         ]
       }
+    },
+    {
+      "name": "CookedFrogLegs",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooked_frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/test/item/CookedFrogLegsItem.java",
+          "src/main/resources/assets/test/items/cooked_frog_legs.json",
+          "src/main/resources/assets/test/models/item/cooked_frog_legs.json"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegsCampfire",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs_campfire",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/recipe/cooking_frog_legs_campfire.json",
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs_campfire.json"
+        ]
+      }
+    },
+    {
+      "name": "FrogLegsLoot",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_legs_loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_table/entities/frog.json"
+        ]
+      }
+    },
+    {
+      "name": "FrogLegs",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/models/item/frog_legs.json",
+          "src/main/resources/assets/test/items/frog_legs.json",
+          "src/main/java/net/mcreator/test/item/FrogLegsItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegs",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs.json",
+          "src/main/resources/data/test/recipe/cooking_frog_legs.json"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegsSmoking",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs_smoking",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs_smoking.json",
+          "src/main/resources/data/test/recipe/cooking_frog_legs_smoking.json"
+        ]
+      }
+    },
+    {
+      "name": "FrogPotion",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_potion",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/test/recipe/brewing/FrogPotionBrewingRecipe.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "ITEMS:minecraft:meat": [
+      "~CUSTOM:FrogLegs",
+      "~CUSTOM:CookedFrogLegs",
       "~CUSTOM:AllayWingsItem"
     ],
     "ITEMS:minecraft:blocksformortar": [
@@ -185,18 +278,16 @@
     "en_us": {
       "item.test.pixie_dust": "Pixie Dust",
       "item.test.allay_wings_item": "Allay Wings Item",
-      "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
-      "advancements.you_monster.descr": "Grind up allay wings using a mortar and pestle.",
-      "advancements.you_monster.title": "You monster..."
+      "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/test/init/TestModItems.java",
-      "src/main/java/net/mcreator/test/TestMod.java",
-      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/test/init/TestModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/net/mcreator/test/init/TestModTabs.java"
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/test/TestMod.java"
     ]
   },
   "foldersRoot": {

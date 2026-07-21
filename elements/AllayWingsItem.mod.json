@@ -37,7 +37,7 @@
       "fixedValue": []
     },
     "glowCondition": {
-      "fixedValue": true
+      "fixedValue": false
     },
     "openGUIOnRightClick": {
       "fixedValue": false

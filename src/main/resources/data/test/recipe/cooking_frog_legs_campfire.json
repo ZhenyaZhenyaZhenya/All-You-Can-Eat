@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "experience": 0.5,
+  "cookingtime": 600,
+  "ingredient": "test:deleted_mod_element",
+  "result": {
+    "id": "test:cooked_frog_legs"
+  }
+}
