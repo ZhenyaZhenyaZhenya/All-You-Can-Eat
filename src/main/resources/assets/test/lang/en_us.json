@@ -1,5 +1,7 @@
 {
   "item.test.pixie_dust": "Pixie Dust",
   "item.test.allay_wings_item": "Allay Wings Item",
-  "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+  "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
+  "item.test.frog_legs": "Raw Frog Legs",
+  "item.test.cooked_frog_legs": "Cooked Frog Legs"
 }

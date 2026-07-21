@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "test:allay_wings_item"
+    "test:frog_legs",
+    "test:allay_wings_item",
+    "test:cooked_frog_legs"
   ]
 }

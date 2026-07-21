@@ -84,12 +84,105 @@
           "src/main/resources/data/test/recipe/mortar_and_pestle_recipe.json"
         ]
       }
+    },
+    {
+      "name": "FrogLegs",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/test/item/FrogLegsItem.java",
+          "src/main/resources/assets/test/models/item/frog_legs.json",
+          "src/main/resources/assets/test/items/frog_legs.json"
+        ]
+      }
+    },
+    {
+      "name": "CookedFrogLegs",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooked_frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/models/item/cooked_frog_legs.json",
+          "src/main/java/net/mcreator/test/item/CookedFrogLegsItem.java",
+          "src/main/resources/assets/test/items/cooked_frog_legs.json"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegs",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/recipe/cooking_frog_legs.json",
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs.json"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegsCampfire",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs_campfire",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/recipe/cooking_frog_legs_campfire.json",
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs_campfire.json"
+        ]
+      }
+    },
+    {
+      "name": "CookingFrogLegsSmoking",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooking_frog_legs_smoking",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/advancement/recipes/cooking_frog_legs_smoking.json",
+          "src/main/resources/data/test/recipe/cooking_frog_legs_smoking.json"
+        ]
+      }
+    },
+    {
+      "name": "FrogPotion",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_potion",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/test/recipe/brewing/FrogPotionBrewingRecipe.java"
+        ]
+      }
+    },
+    {
+      "name": "FrogLegsLoot",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frog_legs_loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_table/entities/frog.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "ITEMS:minecraft:meat": [
+      "~CUSTOM:CookedFrogLegs",
+      "~CUSTOM:FrogLegs",
       "~CUSTOM:AllayWingsItem"
     ],
     "ITEMS:minecraft:blocksformortar": [
@@ -139,7 +232,9 @@
     "en_us": {
       "item.test.pixie_dust": "Pixie Dust",
       "item.test.allay_wings_item": "Allay Wings Item",
-      "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+      "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
+      "item.test.frog_legs": "Raw Frog Legs",
+      "item.test.cooked_frog_legs": "Cooked Frog Legs"
     }
   },
   "metadata": {
