@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "test:pixie_dust"
+    },
+    "title": {
+      "translate": "advancements.you_monster.title"
+    },
+    "description": {
+      "translate": "advancements.you_monster.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "you_monster_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minecraft:adventure/adventuring_time"
+}

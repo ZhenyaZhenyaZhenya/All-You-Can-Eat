@@ -9,8 +9,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/test/models/item/pixie_dust.json",
-          "src/main/resources/assets/test/items/pixie_dust.json",
-          "src/main/java/net/mcreator/test/item/PixieDustItem.java"
+          "src/main/java/net/mcreator/test/item/PixieDustItem.java",
+          "src/main/resources/assets/test/items/pixie_dust.json"
         ]
       }
     },
@@ -40,9 +40,9 @@
       "registry_name": "allay_wings_item",
       "metadata": {
         "files": [
-          "src/main/resources/assets/test/models/item/allay_wings_item.json",
+          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java",
           "src/main/resources/assets/test/items/allay_wings_item.json",
-          "src/main/java/net/mcreator/test/item/AllayWingsItemItem.java"
+          "src/main/resources/assets/test/models/item/allay_wings_item.json"
         ]
       }
     },
@@ -66,9 +66,9 @@
       "registry_name": "mortrar_and_pestle_item",
       "metadata": {
         "files": [
-          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json",
           "src/main/resources/assets/test/models/item/mortrar_and_pestle_item.json",
-          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java"
+          "src/main/java/net/mcreator/test/item/MortrarAndPestleItemItem.java",
+          "src/main/resources/assets/test/items/mortrar_and_pestle_item.json"
         ]
       }
     },
@@ -82,6 +82,52 @@
         "files": [
           "src/main/resources/data/test/advancement/recipes/mortar_and_pestle_recipe.json",
           "src/main/resources/data/test/recipe/mortar_and_pestle_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "YouMonster",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "you_monster",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/test/advancement/you_monster.json"
+        ]
+      }
+    },
+    {
+      "name": "MortarGrind",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mortar_grind",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/test/procedures/MortarGrindProcedure.java"
         ]
       }
     }
@@ -139,16 +185,18 @@
     "en_us": {
       "item.test.pixie_dust": "Pixie Dust",
       "item.test.allay_wings_item": "Allay Wings Item",
-      "item.test.mortrar_and_pestle_item": "Mortrar and pestle"
+      "item.test.mortrar_and_pestle_item": "Mortrar and pestle",
+      "advancements.you_monster.descr": "Grind up allay wings using a mortar and pestle.",
+      "advancements.you_monster.title": "You monster..."
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/test/init/TestModItems.java",
-      "src/main/java/net/mcreator/test/init/TestModTabs.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/test/TestMod.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/test/TestMod.java"
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/test/init/TestModTabs.java"
     ]
   },
   "foldersRoot": {
